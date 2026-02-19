@@ -1,0 +1,31 @@
+# Entorno para notebooks N0_ ... N7_ (MA2007B)
+# Crear entorno:
+#   python3 -m venv .venv
+#   source .venv/bin/activate
+#   python -m pip install --upgrade pip
+#   pip install -r requirements_n0_n7.txt
+
+numpy
+scipy
+pandas
+matplotlib
+seaborn
+scikit-learn
+plotly
+
+# Topological Data Analysis
+gudhi
+ripser
+persim
+tadasets
+kmapper
+giotto-tda
+umap-learn
+
+# Utilidades adicionales usadas en notebooks
+kagglehub
+openml
+pylatex
+
+# En N5 se usa nolitsa desde GitHub
+git+https://github.com/manu-mannattil/nolitsa.git

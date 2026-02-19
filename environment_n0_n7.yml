@@ -1,0 +1,25 @@
+name: ma2007b-n0-n7
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - plotly
+  - gudhi
+  - ripser
+  - persim
+  - tadasets
+  - kmapper
+  - giotto-tda
+  - umap-learn
+  - kagglehub
+  - openml
+  - pylatex
+  - pip:
+      - git+https://github.com/manu-mannattil/nolitsa.git
